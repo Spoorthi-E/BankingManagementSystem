@@ -1,0 +1,29 @@
+# Compiled class files
+*.class
+target/
+bin/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Build files
+build/
+
+# Server files
+Servers/
+
+# Database credentials (IMPORTANT - don't upload passwords!)
+**/DBConnection.java
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
